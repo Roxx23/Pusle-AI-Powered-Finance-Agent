@@ -1,0 +1,27 @@
+# Install these packages ONE BY ONE to identify the problem
+
+# Step 1: Core web framework
+pip install fastapi uvicorn
+
+# Step 2: Configuration
+pip install python-dotenv
+
+# Step 3: Database  
+pip install sqlalchemy
+
+# Step 4: HTTP clients
+pip install requests httpx
+
+# Step 5: Stock data
+pip install yfinance
+
+# Step 6: File handling
+pip install python-multipart
+
+# Step 7: AI (if this fails, skip it - app still works!)
+pip install groq
+
+# Verify installation
+python -c "import fastapi; print('FastAPI:', fastapi.__version__)"
+python -c "import yfinance; print('yfinance installed OK')"
+python -c "from groq import Groq; print('Groq installed OK')"
